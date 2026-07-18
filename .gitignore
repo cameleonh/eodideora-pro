@@ -1,0 +1,8 @@
+.pytest_tmp/
+.ruff_cache/
+.omx/
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+*.sqlite3
